@@ -14,8 +14,8 @@ import os
 # CONFIGURATION
 # -----------------------------------------
 
-ObjName = "LS V +44 17"
-Program = "ARAS LMBX"
+ObjName = "LS Peg"
+Program = "ARAS Dwarf Novae"
 File0 = 'dwarf_novae.csv'
 hr = "0"  # Priority HR
 lr = "0"  # Priority LR
@@ -41,31 +41,50 @@ print()
 # RECUPERATION DES DONNEES SIMBAD
 # -----------------------------------------
 
-try:
-    ObjectCoordinates = SkyCoord.from_name(ObjName)
-except Exception as e:
-    print("Erreur : impossible de résoudre l’objet dans Simbad.")
-    print("Message :", e)
-    exit(1)
+# try:
+#     ObjectCoordinates = SkyCoord.from_name(ObjName)
+# except Exception as e:
+#     print("Erreur : impossible de résoudre l’objet dans Simbad.")
+#     print("Message :", e)
+#     exit(1)
 
-simbad = Simbad()
-simbad.add_votable_fields('sp_type')
-simbad.add_votable_fields('V')
+# simbad = Simbad()
+# simbad.add_votable_fields('sp_type')
+# simbad.add_votable_fields('V')
 
-result_table = simbad.query_object(ObjName)
+# result_table = simbad.query_object(ObjName)
 
-if result_table is None:
-    print("Erreur : Simbad n’a retourné aucun résultat pour", ObjName)
-    exit(1)
+# if result_table is None:
+#     print("Erreur : Simbad n’a retourné aucun résultat pour", ObjName)
+#     exit(1)
 
-result_table.pprint(show_unit=True)
+# result_table.pprint(show_unit=True)
 
-# Récupération RA/DEC/Mag
-Coord1 = f"{result_table['ra'][0]:.3f}"
-Coord2 = f"{result_table['dec'][0]:.3f}"
+# # Récupération RA/DEC/Mag
+# Coord1 = f"{result_table['ra'][0]:.3f}"
+# Coord2 = f"{result_table['dec'][0]:.3f}"
 
-MagV = result_table['V'][0]
-MagV = "?" if MagV is None else str(MagV)
+# MagV = result_table['V'][0]
+# MagV = "?" if MagV is None else str(MagV)
+
+
+
+
+# -----------------------------------------
+# ALTERNATIVE SIMBAD OUT
+# -----------------------------------------
+
+
+Coord1 = "21 51 57.93"
+Coord2 = "+14 06 53.3 "
+MagV = "11.55 - 14.3"
+
+
+
+
+
+
+
 
 # -----------------------------------------
 # CREATION DE LA PAGE A PARTIR DE LA MAQUETTE
