@@ -14,7 +14,7 @@ import os
 # CONFIGURATION
 # -----------------------------------------
 
-ObjName = "LS Peg"
+ObjName = "TCP J00191270+2207325"
 Program = "ARAS Dwarf Novae"
 File0 = 'dwarf_novae.csv'
 hr = "0"  # Priority HR
@@ -75,9 +75,9 @@ print()
 # -----------------------------------------
 
 
-Coord1 = "21 51 57.93"
-Coord2 = "+14 06 53.3 "
-MagV = "11.55 - 14.3"
+Coord1 = "00 19 12.70"
+Coord2 = "+22 07 32.5 "
+MagV = "~ 12.5 (outburst)"
 
 
 
