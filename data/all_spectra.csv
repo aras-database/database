@@ -17602,3 +17602,4 @@ dumb;star_name_string;date;time;jd;observer;site;resolution;lambda_min;lambda_ma
 0;omicet;2026-12-13;05:03;61387.711;AST;AWO-US;9000;3750;9240;asdb_omicet_20261213_210.fit;asdb_omicet_20261213_210.png;1797198568;
 0;sulyn;2026-12-12;04:43;61386.697;AST;AWO-US;9000;3775;9300;asdb_sulyn_20261212_196.fit;asdb_sulyn_20261212_196.png;1797198568;
 0;zand;2026-12-12;03:31;61386.647;FAS;DCO-US;9000;3775;9290;asdb_zand_20261212_147.fit;asdb_zand_20261212_147.png;1797198568;
+0;egand;2026-12-14;02:53;61388.62;FAS;DCO-US;9000;3750;9300;asdb_egand_20261214_120.fit;asdb_egand_20261214_120.png;1797334323; 
