@@ -80,7 +80,7 @@ for f in files:
     if n==4:
             ObjectName = "Nova Sgr 2026d"
             ObjectName1 = "Nova Sgr 2026d"
-            ObjectName2 = "e"
+            ObjectName2 = ""
             ObjectName3 = "ASASSN-26fc"
    
   
